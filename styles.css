@@ -1,0 +1,18 @@
+p{
+    color: blue;
+}
+
+.cor_verde{
+   color: rgb(123, 209, 123);
+   font-size: 30px;
+}
+
+.cor_azul{
+    color: rgb(197, 204, 61);
+    font-size: 30px;
+}
+
+ .pacote01{
+        color: aqua;
+        font-size: 50px;
+      }
